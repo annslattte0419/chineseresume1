@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>蔡孟安 Meng An Tsai｜Resume Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top">Meng An Tsai</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#search">Search</a>
+      <a href="#featured">Editor's Picks</a>
+      <a href="#results">Resume</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Journalism · Social Content · Brand Insight</p>
+        <h1>把生活觀察，轉譯成有質感的內容影響力。</h1>
+        <p class="lead">我是蔡孟安，政治大學新聞學系、輔修法律。我的履歷結合新聞採訪、社群短影音、音樂文化與品牌洞察，擅長把年輕世代的日常經驗整理成可被理解、也可被傳播的內容。</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#search">搜尋履歷</a>
+          <a class="btn secondary" href="#featured">看精選經歷</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="Profile photo and summary">
+        <img class="profile-photo" src="profile.jpg" alt="蔡孟安個人照片" />
+        <div class="profile-info">
+          <p class="card-kicker">Profile</p>
+          <h2>蔡孟安</h2>
+          <p>內容創作 × 新聞採訪 × 品牌策略</p>
+          <div class="quick-stats">
+            <div><strong>4</strong><span>KKBOX 最高排名</span></div>
+            <div><strong>6,800+</strong><span>單支 Reels 觀看</span></div>
+            <div><strong>NCCU</strong><span>新聞系輔法律</span></div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="about" class="section about-section">
+      <div class="section-label">Why Me</div>
+      <div class="section-body">
+        <h2>不只是做內容，而是知道內容為什麼會被看見。</h2>
+        <p>我的核心能力來自三條線：新聞訓練帶來的採訪與敘事能力、法律輔修帶來的議題理解力，以及 KKBOX 校園大使、2nd STREET 專案與社群短影音累積出的品牌溝通經驗。</p>
+      </div>
+    </section>
+
+    <section id="search" class="search-panel">
+      <div>
+        <p class="eyebrow">Search Entry</p>
+        <h2>想快速看哪一類經歷？</h2>
+        <p>下方按鈕都會直接篩選本頁資料，不會跳到打不開的外部連結。</p>
+      </div>
+      <div class="search-box">
+        <input id="searchInput" type="search" placeholder="輸入關鍵字，例如：KKBOX / 新聞 / 品牌 / 短影音" />
+        <select id="typeFilter" aria-label="分類篩選">
+          <option value="all">全部分類</option>
+          <option value="experience">經歷</option>
+          <option value="project">作品 / 專案</option>
+          <option value="education">學歷</option>
+        </select>
+        <select id="sortSelect" aria-label="排序">
+          <option value="rankAsc">精選排序</option>
+          <option value="rankDesc">反向排序</option>
+          <option value="titleAsc">名稱 A-Z</option>
+        </select>
+      </div>
+      <div class="examples" aria-label="範例查詢">
+        <button type="button" data-query="KKBOX">KKBOX</button>
+        <button type="button" data-query="短影音">短影音</button>
+        <button type="button" data-query="新聞">新聞</button>
+        <button type="button" data-query="品牌">品牌策略</button>
+        <button type="button" data-query="法律">法律</button>
+      </div>
+    </section>
+
+    <section class="summary-strip" aria-label="Quick summary">
+      <div><span id="totalCount">0</span><p>目前結果</p></div>
+      <div><span>3</span><p>核心能力：內容、新聞、策略</p></div>
+      <div><span>8</span><p>履歷資料項目</p></div>
+    </section>
+
+    <section id="featured" class="section featured-section">
+      <div class="section-label">Editor's Picks</div>
+      <div class="section-body">
+        <h2>編輯精選案例</h2>
+        <div class="featured-grid">
+          <article>
+            <span>01</span>
+            <h3>KKBOX 校園大使</h3>
+            <p>把音樂興趣、舞蹈與社群趨勢結合，創造 6,800+ 觀看短影音。</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>大學報記者</h3>
+            <p>訓練採訪、寫作、影音新聞與專題敘事能力。</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>2nd STREET 行銷企劃</h3>
+            <p>從消費者洞察出發，整理品牌印象、購買動機與溝通策略。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="results" class="results-section">
+      <div class="results-head">
+        <div>
+          <p class="eyebrow">Results List</p>
+          <h2>履歷結果列表</h2>
+        </div>
+        <p class="small-note">資料從同資料夾的 <code>resume_data.csv</code> 讀取。</p>
+      </div>
+      <div id="resultsList" class="results-list"></div>
+      <div class="pagination">
+        <button type="button" id="prevBtn">上一頁</button>
+        <span id="pageInfo">1 / 1</span>
+        <button type="button" id="nextBtn">下一頁</button>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+      <p class="eyebrow">Contact</p>
+      <h2>Let’s make stories visible.</h2>
+      <div class="contact-links">
+        <a href="mailto:a0903129910@gmail.com">a0903129910@gmail.com</a>
+        <a href="tel:0903129910">0903-129-910</a>
+        <a href="https://www.instagram.com/annyanny0419/" target="_blank" rel="noreferrer">Instagram</a>
+        <span>LINE：annyanny0419</span>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const state = { data: [], filtered: [], page: 1, perPage: 4 };
+    const $ = (id) => document.getElementById(id);
+
+    const fallbackData = [
+      {type:'experience',title:'KKBOX 校園大使',role:'社群內容創作 / 校園推廣',period:'2025',rank:'1',summary:'最高排名第 4 名（30 人中），製作音樂主題短影音，單支 Reels 6,800+ 觀看。',details:'關注西洋與韓國流行音樂，將音樂、舞蹈與生活觀察轉化為社群內容。',link:'',tag:'Music,Reels,Social Content'},
+      {type:'experience',title:'大學報 記者',role:'專題 / 影音新聞製作',period:'2024 - Present',rank:'2',summary:'參與專題與影音新聞製作，熟悉採訪、資料整理、敘事架構與新聞寫作。',details:'關注社會議題、消費文化與年輕世代生活現象。',link:'',tag:'Journalism,Interview,Video News'}
+    ];
+
+    function parseCSV(text) {
+      const rows = [];
+      let row = [], value = '', inQuotes = false;
+      for (let i = 0; i < text.length; i++) {
+        const char = text[i], next = text[i + 1];
+        if (char === '"' && inQuotes && next === '"') { value += '"'; i++; }
+        else if (char === '"') inQuotes = !inQuotes;
+        else if (char === ',' && !inQuotes) { row.push(value); value = ''; }
+        else if ((char === '\n' || char === '\r') && !inQuotes) {
+          if (value || row.length) { row.push(value); rows.push(row); row = []; value = ''; }
+          if (char === '\r' && next === '\n') i++;
+        } else value += char;
+      }
+      if (value || row.length) rows.push([...row, value]);
+      const headers = rows.shift().map(h => h.trim().replace(/^\uFEFF/, ''));
+      return rows.filter(r => r.length > 1).map(r => Object.fromEntries(headers.map((h, i) => [h, r[i] || ''])));
+    }
+
+    function applyFilters() {
+      const q = $('searchInput').value.trim().toLowerCase();
+      const type = $('typeFilter').value;
+      const sort = $('sortSelect').value;
+      state.filtered = state.data.filter(item => {
+        const blob = Object.values(item).join(' ').toLowerCase();
+        return (!q || blob.includes(q)) && (type === 'all' || item.type === type);
+      });
+      state.filtered.sort((a,b) => {
+        if (sort === 'rankDesc') return Number(b.rank) - Number(a.rank);
+        if (sort === 'titleAsc') return a.title.localeCompare(b.title, 'zh-Hant');
+        return Number(a.rank) - Number(b.rank);
+      });
+      state.page = 1;
+      render();
+    }
+
+    function render() {
+      const totalPages = Math.max(1, Math.ceil(state.filtered.length / state.perPage));
+      state.page = Math.min(state.page, totalPages);
+      const start = (state.page - 1) * state.perPage;
+      const items = state.filtered.slice(start, start + state.perPage);
+      $('totalCount').textContent = state.filtered.length;
+      $('pageInfo').textContent = `${state.page} / ${totalPages}`;
+      $('prevBtn').disabled = state.page <= 1;
+      $('nextBtn').disabled = state.page >= totalPages;
+      $('resultsList').innerHTML = items.length ? items.map(item => `
+        <article class="result-card">
+          <div class="result-meta"><span>${item.type}</span><span>${item.period}</span><span>#${item.rank}</span></div>
+          <h3>${item.title}</h3>
+          <p class="role">${item.role}</p>
+          <p>${item.summary}</p>
+          <p class="details">${item.details}</p>
+          <div class="tag-row">${item.tag.split(',').map(t => `<em>${t.trim()}</em>`).join('')}</div>
+        </article>`).join('') : '<p class="empty">找不到結果，試試「KKBOX」、「新聞」或「品牌」。</p>';
+    }
+
+    $('searchInput').addEventListener('input', applyFilters);
+    $('typeFilter').addEventListener('change', applyFilters);
+    $('sortSelect').addEventListener('change', applyFilters);
+    document.querySelectorAll('[data-query]').forEach(btn => btn.addEventListener('click', () => {
+      $('searchInput').value = btn.dataset.query;
+      document.querySelector('#results').scrollIntoView({ behavior: 'smooth' });
+      applyFilters();
+    }));
+    $('prevBtn').addEventListener('click', () => { state.page--; render(); });
+    $('nextBtn').addEventListener('click', () => { state.page++; render(); });
+
+    fetch('resume_data.csv')
+      .then(res => res.ok ? res.text() : Promise.reject())
+      .then(text => { state.data = parseCSV(text); state.filtered = state.data; render(); })
+      .catch(() => { state.data = fallbackData; state.filtered = state.data; render(); });
+  </script>
+</body>
+</html>
